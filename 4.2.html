@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>User Registration</title>
+    </head>
+    <body>
+        <h1>User Registration Form</h1>
+        <form action="#" method="get" enctype="multipart/form-data">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <p><label for="full-name">Name</label><br><input type="text" id="full-name" name="name" autocomplete="name" required aria-required="true"></p>
+                <p><label for="email">Email</label><br><input type="email" id="email" name="email" autocomplete="email" required aria-required="true"></p>
+                <p><label for="new-password">Password</label><br><input type="password" id="new-password" name="password" minlength="6" required aria-required="true"></p>
+                <p><label for="confirm-password">Confirm Password</label><br><input type="password" id="confirm-password" name="confirm_password" minlength="6" required aria-required="true"></p>
+                <p><label for="birth-date">Date of Birth</label><br><input type="date" id="birth-date" name="dob" required aria-required="true"></p>
+                <p>Gender<br><input type="radio" id="gender-male" name="gender" value="Male" required><label for="gender-male">Male</label> <input type="radio" id="gender-female" name="gender" value="Female"><label for="gender-female">Female</label> <input type="radio" id="gender-other" name="gender" value="Other"><label for="gender-other">Other</label></p>
+            </fieldset>
+            <fieldset>
+                <legend>Additional Information</legend>
+                <p>Skills<br><input type="checkbox" id="skill-html" name="skills" value="HTML"><label for="skill-html">HTML</label> <input type="checkbox" id="skill-css" name="skills" value="CSS"><label for="skill-css">CSS</label> <input type="checkbox" id="skill-js" name="skills" value="JavaScript"><label for="skill-js">JavaScript</label></p>
+                <p><label for="country">Country</label><br><select id="country" name="country" required aria-required="true"><option value="">Select country</option><option value="India">India</option><option value="USA">United States</option><option value="UK">United Kingdom</option><option value="Canada">Canada</option></select></p>
+                <p><label for="photo">Profile Photo</label><br><input type="file" id="photo" name="photo" accept="image/*"></p>
+            </fieldset>
+            <p>
+                <button type="submit">Register</button> 
+                <button type="reset">Reset</button>
+            </p>
+        </form>
+    </body>
+</html>
