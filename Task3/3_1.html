@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lab 3 - Advanced Positioning and Float</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding-top: 60px;
+        }
+        .box {
+            width: 200px;
+            height: 80px;
+            padding: 10px;
+            margin: 15px;
+            text-align: center;
+            font-size: 18px;
+        }
+        .box1 {
+            position: static;
+            background-color: lightblue;
+        }
+        .box2 {
+            position: relative;
+            top: 30px;
+            left: 50px;
+            background-color: lightgreen;
+        }
+        .box3 {
+            position: static;
+            background-color: lightcoral;
+        }
+        .float-image {
+            width: 200px;
+            height: 150px;
+            float: left;
+            margin-right: 20px;
+            margin-bottom: 10px;
+        }
+        .float-section {
+            margin: 20px;
+            padding: 15px;
+            overflow: auto;
+            background-color: #f2f2f2;
+        }
+        .float-section p {
+            font-size: 18px;
+            line-height: 1.6;
+            text-align: justify;
+        }
+        .container {
+            position: relative;
+            margin: 20px;
+            min-height: 250px;
+            padding: 20px;
+            padding-left: 220px;
+            background-color: #eeeeee;
+            box-sizing: border-box;
+        }
+        .sidebar {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 200px;
+            height: 100%;
+            background-color: steelblue;
+            color: white;
+            padding: 15px;
+            box-sizing: border-box;
+        }
+        .content {
+            background-color: white;
+            padding: 20px;
+            min-height: 210px;
+        }
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: #222222;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            z-index: 1000;
+            box-sizing: border-box;
+        }
+        .scroll-section {
+            margin: 20px;
+            padding: 20px;
+            background-color: lightyellow;
+            height: 700px;
+        }
+    </style>
+</head>
+<body>
+    <h2>1. Static and Relative Positioning</h2>
+    <div class="box box1">
+        Static Box 1
+    </div>
+    <div class="box box2">
+        Relative Box 2
+    </div>
+    <div class="box box3">
+        Static Box 3
+    </div>
+    <hr>
+    <h2>2. Float an Image to the Left</h2>
+    <div class="float-section">
+        <img class="float-image"
+             src="scorsese.jpg"
+             alt="Nature Image">
+        <p>
+            Wake up to reality. Nothing ever goes as planned in this accursed world. The longer you live, the more you realize that the only things that truly exist in this reality are merely pain, suffering and futility. Listen, everywhere you look in this world, wherever there is light, there will always be shadows to be found as well. As long as there is a concept of victors, the vanquished will also exist. The selfish intent of wanting to preserve peace, initiates war and hatred is born in order to protect love. There are nexuses causal relationships that cannot be separated. I want to sever the fate of the world. A world of only victors. A world of only peace. A world of only love. I will create such a world. I am the ghost of the uchiha.
+        </p>
+    </div>
+    <hr>
+    <h2>3. Two Column Layout</h2>
+    <div class="container">
+        <div class="sidebar">
+            <h3>Sidebar</h3>
+            <p>Home</p>
+            <p>About</p>
+            <p>Services</p>
+            <p>Contact</p>
+        </div>
+        <div class="content">
+            <h3>Main Content Area</h3>
+            <p>
+                This is the main content area of the webpage.
+                It occupies the remaining available space beside
+                the sidebar.
+            </p>
+            <p>
+                The sidebar is positioned absolutely inside
+                the parent container, which uses relative positioning.
+            </p>
+
+        </div>
+    </div>
+    <hr>
+    <h2>4. Fixed Header</h2>
+    <div class="scroll-section">
+        <h3>Fixed Header Demonstration</h3>
+        <p>
+            The header at the top of this webpage uses
+            position: fixed. It stays visible at the top
+            of the browser even when the page is scrolled.
+        </p>
+        <p>
+            Scroll down to observe that the header
+            remains in the same position.
+        </p>
+        <h3>Scrolling Content</h3>
+        <p>
+            CSS positioning helps us create modern web layouts.
+            Fixed positioning is useful for navigation bars,
+            headers and menus.
+        </p>
+    </div>
+</body>
+</html>

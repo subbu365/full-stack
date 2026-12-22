@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title style="font-size: medium;">CSS Selectors & Basic Styling</title>
+    <style>
+        h2::before {
+    content: "😊";
+    color: darkgreen;
+    margin-right: 6px;
+}
+        p{
+            color: rgb(227, 93, 93);
+            font-size: medium;
+            font-style: italic;
+            text-align: left;
+        }
+        p::first-letter {
+                font-size: 28px;
+                font-weight: bold;
+                color: rgb(20, 131, 20);
+            }
+        #Footer{
+            text-align: center;
+            background-color: rgb(47, 82, 162);
+            font-weight: bold;
+            font-family: cursive;
+        }
+        .Fruit{
+            background-color:rgb(33, 116, 117);
+            font-family: 'Times New Roman';
+            font-size: medium;
+            font-style: oblique;
+            font-size-adjust: inherit;
+
+        }
+        .Name{
+            background-color:darkgray;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: large;
+            font-size-adjust: inherit;
+
+        }
+        li:hover {
+                background-color: gold;
+                cursor: pointer;
+            }
+        li:nth-child(even){
+            background-color:rgb(76, 235, 92);
+            font-size: medium;
+        }
+        a[target="_blank"] {
+                display: inline-block;
+                margin-top: 12px;
+                margin-right: 10px;
+                padding: 8px 14px;
+                text-decoration: none;
+                font-weight: bold;
+                border-radius: 5px;
+            }
+
+            a[href*="google"] {
+                background-color: #e8f0fe;
+                color: #1a73e8;
+                border: 1px solid #1a73e8;
+            }
+
+            a[href*="youtube"] {
+                background-color: #fce8e6;
+                color: #d93025;
+                border: 1px solid #d93025;
+            }
+            a:hover{
+                background-color: burlywood;
+                cursor: pointer;
+            }
+    </style>
+    </head>
+    <body>
+        <h1>Avengers: Doomsday</h1>
+        <h2>dialogues from the film</h2>
+
+        <p>You knew one Stark, but Doom has buried thousands.</p>
+        <p>There were six of us. We were called the Avengers.</p>
+        <p>Hell answers to me! For I am DOOM!</p>
+
+        <h1>Different heroes that are in doomsday</h1>
+        <h2>1.teams</h2>
+        <br>
+    <ol>
+        <li class="Fruit">fantastic four</li>
+        <li class="Fruit">x men</li>
+        <li class="Fruit">Avengerz</li>
+    </ol>
+    <h2>2.Heroes</h2>
+    <ul>
+        <li class="Name">Captain America</li>
+        <li class="Name">Iron Man</li>
+        <li class="Name">Thor</li>
+    </ul>
+    <h2>3.new heroes</h2>
+    <ul>
+  <li>loved ones
+    <ol>
+      <li>shang chi</li>
+      <li>namor</li>
+    </ol>
+  </li>
+  <li>hated ones
+  </li>
+</ul>
+    <div id="Footer">
+        <h2>Unique Div Section</h2>
+        <p>
+            This paragraph is inside a div element with unique id
+    </p>
+    </div>
+    <a href="https://in.bookmyshow.com/movies/mumbai/avengers-doomsday/ET00439706", target="_blank">Click Here to book tickets</a>
+    <a href="https://www.disney.com/", target="_blank">Click Here to know more</a>
+        </body>
+</html>
